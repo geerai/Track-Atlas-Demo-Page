@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0b0f10" />
+    <meta name="theme-color" content="#ffffff" />
     <title>Track Atlas — MIDI Arrangement Demo</title>
     <meta name="description" content="Listen to and inspect piano, guitar, bass, drums and melody across five selected MIDI arrangements." />
     <link rel="stylesheet" href="styles.css" />
@@ -22,6 +22,10 @@
           <p class="eyebrow">MIDI ARRANGEMENT INSPECTOR / AUDIO DEMO</p>
           <h1>See the arrangement.<br /><em>Hear every track.</em></h1>
           <p class="intro">Five selected MIDI arrangements. Piano, guitar, bass, drums and melody stay synchronized on one timeline.</p>
+          <nav class="hero-actions" aria-label="Page sections">
+            <a class="pill dark" href="#arrangements">▶ Listen to arrangements</a>
+            <a class="pill" href="#dataset">About the dataset</a>
+          </nav>
         </div>
         <aside class="shape-card" aria-label="Dataset shape">
           <span>Dataset shape</span>
@@ -30,7 +34,7 @@
         </aside>
       </section>
 
-      <section class="workspace" aria-label="MIDI arrangement player">
+      <section class="workspace" id="arrangements" aria-label="MIDI arrangement player">
         <div class="song-tabs" id="song-tabs" role="tablist" aria-label="Choose a MIDI file"></div>
 
         <header class="transport">
@@ -75,7 +79,7 @@
         </footer>
       </section>
 
-      <section class="dataset-guide">
+      <section class="dataset-guide" id="dataset">
         <p class="eyebrow">ABOUT THE DATASET</p>
         <div class="dataset-heading">
           <h2>Arrangement and melody,<br /><em>aligned as one system.</em></h2>
